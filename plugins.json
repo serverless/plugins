@@ -15,7 +15,7 @@
     "status": "active"
 },{
     "name": "serverless-aws-function-url-custom-domain",
-    "description": "Setup cloudfront distrubution and route53 record for AWS Lambda with Function URL",
+    "description": "Custom domains for AWS Lambda function URLs, using CloudFront and Route 53. No API Gateway needed.",
     "githubUrl": "https://github.com/wangsha/serverless-aws-function-url-custom-domain",
     "status": "active"
 },{
